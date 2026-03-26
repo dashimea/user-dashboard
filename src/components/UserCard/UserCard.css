@@ -1,0 +1,85 @@
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid #d4d4d4;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.user-card__image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #f0f0f0;
+}
+
+.user-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.user-card__name {
+    margin: 0;
+    font-size: 17px;
+    color: #333;
+}
+
+.user-card__meta {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+.users-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 12px 30px;
+}
+
+.users-page__title {
+    margin: 0 0 12px;
+    font-size: 24px;
+}
+
+.users-page__search {
+    width: 100%;
+    margin-bottom: 16px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+.users-page__search:focus {
+    border-color: #5b8def;
+}
+
+.users-page__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.users-page__state {
+    margin: 10px 0;
+}
+
+.users-page__state--error {
+    color: #cc0000;
+}
